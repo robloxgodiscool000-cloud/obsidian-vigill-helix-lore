@@ -1,7 +1,7 @@
 # The Sovereign Nation of Pleroma
 
 > [!summary] Overview
->The Sovereign Nation of Pleroma is a new-age nation born out of the dying giant of the United States of America. Originally an enclave known as Imperia, which is now its capital city, it has exponentially expanded outwards, from the Subsumption the former State of Washington to recently Subsuming the former States of Montana and Alaska. As a nation itself, however, Pleroma roughly possesses 9 million registered citizens. The former states Pleroma now rules are divided into Districts (1-4), with the borders of each being defined by high concrete walls and extended railway lines.
+>The Sovereign Nation of Pleroma is a new-age nation born out of the dying giant of the United States of America. Originally an enclave known as Imperia, which is now its capital city, it has exponentially expanded outwards, from the Subsumption the former State of Washington to recently Subsuming the former States of Idaho and Alaska. As a nation itself, however, Pleroma roughly possesses 9 million registered citizens. The former states Pleroma now rules are divided into Districts (1-4), with the borders of each being defined by high concrete walls and extended railway lines.
 
 ## Governance
 * **Pleroma** is ruled, centrally, by the Senate, which holds authority over all Pleromian Districts. The Senatorial Building is built in Imperia, and its members include roughly 300 Senators & adjacent leaders, though the Four Governors of the Districts hold the power to initialise motions, veto them and hold the strongest voting powers.
