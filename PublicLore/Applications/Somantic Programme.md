@@ -6,7 +6,7 @@ reapply_days: 14
 review_channel: "1572446987221999687"
 reviewer_role: 1533579914240987260, 1533579914240987259
 ---
-> **IMPERIAN REGISTRY OF SOMANTIC STATUS: FORM S-1**
+> **IMPERIAN REGISTRY OF SOMANTIC STATUS**
 > Issued under the authority of the Senate of Imperia. All declarations are recorded and subject to verification by the FERRAPHEX Urban Prefecture, following distribution by the Magistrate's Hall. Falsification constitutes an offence against the State.
 
 Apart from the first and last sections, this application is written **in character**, as your OC filling in their own registration form. It tests your writing and your understanding of Pleroma. Quality matters more than speed, and every answer must be your own work.
